@@ -1,0 +1,15 @@
+{
+ "bg": "#f6f4f0",
+ "ink": "#1c2430",
+ "acc": "#b4551e",
+ "on_acc": "#ffffff",
+ "card": "#ffffff",
+ "hdr": "#20303e",
+ "hdr_ink": "#ffffff",
+ "acc2": "#f0a468",
+ "dim": "#5b6672",
+ "line": "#c9cfd6",
+ "шрифт": "system-ui,-apple-system,sans-serif",
+ "шрифт_заголовки": "",
+ "css_доп": ""
+}
