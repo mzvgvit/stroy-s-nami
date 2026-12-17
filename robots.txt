@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /blog_articles/
+
+Sitemap: https://stroysnami77.ru/sitemap.xml
